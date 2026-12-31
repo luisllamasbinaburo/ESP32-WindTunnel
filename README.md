@@ -9,6 +9,8 @@ Watch alternating vortices peel away from a cylinder, then tilt a wing across th
 ![Arduino](https://img.shields.io/badge/framework-Arduino-00979D)
 ![Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-green)
 
+**Using a StickS3?** [ESP32-StickS3Lab](https://github.com/luisllamasbinaburo/ESP32-StickS3Lab) includes the optimized StickS3 version of WindTunnel, six other scenes and on-device benchmarks. This standalone sketch targets the M5StickC Plus.
+
 ## Controls
 
 | Action | M5StickC Plus | Windows |
